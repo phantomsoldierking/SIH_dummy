@@ -50,7 +50,7 @@ export default function AboutPage() {
         </Card>
       </section>
 
-      <section className="mt-8">
+      {/* <section className="mt-8">
         <h2 className="font-heading text-2xl font-semibold">Team</h2>
         <div className="mt-4 grid gap-6 md:grid-cols-3">
           <Card className="overflow-hidden">
@@ -93,7 +93,7 @@ export default function AboutPage() {
             </CardContent>
           </Card>
         </div>
-      </section>
+      </section> */}
     </main>
   )
 }

@@ -44,7 +44,7 @@ export function SiteFooter() {
           <div>
             <div className="font-medium">Contact</div>
             <p className="mt-2 text-sm text-muted-foreground">
-              hello@herbsecure.example
+              patilyogeshgpuda@gmail.com
               <br />
               Built by Tech Hunters
             </p>

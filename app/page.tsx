@@ -509,7 +509,7 @@ function FinalCTA() {
           </Button>
         </div>
         <div className="mt-6 text-xs text-muted-foreground">
-          Built by Tech Hunters • Contact: hello@herbsecure.example
+          Built by Tech Hunters • Contact: patilyogeshgpuda@gmail.com
         </div>
       </div>
     </SectionContainer>
